@@ -1,0 +1,5 @@
+# Only the encrypted page in docs/ is published. Everything else stays local.
+/*
+!/.gitignore
+!/docs/
+.DS_Store
